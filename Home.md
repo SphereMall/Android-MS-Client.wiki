@@ -1,4 +1,4 @@
-# SphereMall Gateway PHP SDK
+# SphereMall Gateway Android SDK
 
 Official PHP SDK for integrating with SphereMall Product. [Official documentation](https://github.com/SphereMall/Android-MS-Client/wiki)
 
